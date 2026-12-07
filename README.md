@@ -21,4 +21,4 @@ I help delivery teams in **banking, retirement & wealth and eCommerce** ship pre
 **[MSIT capstone: governed IT helpdesk triage](https://saikatsunilganguly-cpu.github.io/msit5910-helpdesk-capstone/)**  
 Designed a helpdesk triage process with an audit trail, role-based masking of sensitive tickets and a human-review fallback, then ran it as a small delivery: requirements, tagged releases, testing and measured results. Rule-based by design, so every decision can be audited. 98% categorisation accuracy on a 50-ticket test set · 55 automated tests · 5 tagged releases.
 
-📫 saikat.ganguly@outlook.com
+📫 [LinkedIn](https://www.linkedin.com/in/saikatsunilganguly/) · saikat.ganguly@outlook.com
