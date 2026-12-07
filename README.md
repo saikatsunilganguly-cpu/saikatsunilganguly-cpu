@@ -12,6 +12,10 @@ I help delivery teams in **banking, retirement & wealth and eCommerce** ship pre
 - **Fixing queues, not people:** cut a billing team's code-review wait roughly in half through responsible AI adoption.
 - **Governed AI in regulated work:** human-in-the-loop checkpoints and audit logging for AI workflow automation in retirement & wealth.
 
+### 🤖 AI-enabled delivery
+I push hard for AI adoption with **Claude** and **Atlassian Rovo**, and I keep Scrum values intact while doing it. The goal is shorter queues, faster feedback and features that earn value sooner. My rule: AI writes the first draft, and a human stays accountable for what ships.
+**→ [How I use AI day to day to speed up delivery](AI-Enabled-Delivery.md)**
+
 ### Start here
 | Repository | What you'll find |
 |---|---|
