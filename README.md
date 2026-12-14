@@ -20,6 +20,7 @@ I push hard for AI adoption with **Claude** and **Atlassian Rovo**, and I keep S
 | Repository | What you'll find |
 |---|---|
 | [Scrum-Master-Playbook](https://github.com/saikatsunilganguly-cpu/Scrum-Master-Playbook) | How I build trust, coach teams, facilitate and manage stakeholders, including the 5-3-5 framework |
+| [AI-for-Scrum-Masters](https://github.com/saikatsunilganguly-cpu/AI-for-Scrum-Masters) | Sprint Risk Detector, an AI agent kit for Scrum Masters, 68 prompts and responsible-AI guardrails for regulated teams |
 
 ### Applied project
 **[MSIT capstone: governed IT helpdesk triage](https://saikatsunilganguly-cpu.github.io/msit5910-helpdesk-capstone/)**  
