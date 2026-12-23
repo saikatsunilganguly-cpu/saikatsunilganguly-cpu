@@ -20,6 +20,8 @@ the first 5 minutes are about the person, the next 3 are about the work, and the
 | [AI-for-Scrum-Masters](https://github.com/saikatsunilganguly-cpu/AI-for-Scrum-Masters) | Sprint Risk Detector, an AI agent kit for Scrum Masters, 68 prompts and responsible-AI guardrails for regulated teams |
 
 ### Things I've shipped
+- 📘 [Ask My Playbook](https://ask-my-playbook.streamlit.app): ask a real delivery question and get an answer from my own playbook, with the section cited. If it isn't covered, it says so ([code](https://github.com/saikatsunilganguly-cpu/ask-my-playbook))
+- 📊 [RoboDad delivery dashboard](https://saikatsunilganguly-cpu.github.io/RoboDad-Delivery-Dashboard/): sprints, flow and a Monte Carlo forecast from a real Jira board and GitHub, refreshed automatically ([code](https://github.com/saikatsunilganguly-cpu/RoboDad-Delivery-Dashboard))
 - 🤖 [RoboDad](https://robodad.app): a live AI "dad" app for teens. I lead it as product owner ([robodadapp on GitHub](https://github.com/robodadapp)).
 
 ### Credentials
