@@ -1,20 +1,17 @@
 # Saikat Ganguly
-**Scrum Master · Agile Delivery Leader · AI-enabled delivery in regulated industries** · Toronto, Canada
+**Delivery and program leader who makes AI adoption safe and measurable in regulated industries.** Toronto, Canada.
 
-I help delivery teams in **banking, retirement & wealth and eCommerce** ship predictably. I do it by building trust first, measuring flow honestly and adopting AI responsibly.
+I'm Manager – Agile Delivery at Accion Labs. Before that I was a Senior Scrum Master and Project Manager, including an engagement through Ciklum. I run delivery with Scrum and SAFe in commercial and retail banking, retirement and wealth, eCommerce, supply chain and ERP.
 
-**PMP · PMI-ACP · CSP-SM · SAFe RTE** · MSc IT
+### Proof
+1. **Cut a team's code-review wait roughly in half.** A backend billing team had a lead time of about 10 days. About half of it was spent waiting for review, because one senior reviewer was shared across several teams. I got the team's Claude licences approved, encouraged AI-assisted review and made AI upskilling part of bi-weekly performance reviews. The wait dropped by roughly half. → [AI-for-Scrum-Masters](https://github.com/saikatsunilganguly-cpu/AI-for-Scrum-Masters)
+2. **98% categorisation accuracy, 55 automated tests, 5 tagged releases.** My MSIT capstone is a governed IT helpdesk ticket triage tool. To be clear, the 98% comes from a 50-ticket test set, which is small. → [msit5910-helpdesk-capstone](https://github.com/saikatsunilganguly-cpu/msit5910-helpdesk-capstone)
+3. **Human-in-the-loop AI in regulated work.** At a US retirement and wealth provider, I helped design and run AI workflow automation with human-in-the-loop checkpoints and audit logging.
 
----
-
-### What I'm known for
-- **People first:** my [5-3-5 Relationship Framework](https://github.com/saikatsunilganguly-cpu/Scrum-Master-Playbook/blob/main/frameworks/5-3-5-relationship-framework.md): 5 minutes on the person, 3 on the work, 5 on how I can help.
-- **Fixing queues, not people:** cut a billing team's code-review wait roughly in half through responsible AI adoption.
-- **Governed AI in regulated work:** human-in-the-loop checkpoints and audit logging for AI workflow automation in retirement & wealth.
-
-### 🤖 AI-enabled delivery
-I push hard for AI adoption with **Claude** and **Atlassian Rovo**, and I keep Scrum values intact while doing it. The goal is shorter queues, faster feedback and features that earn value sooner. My rule: AI writes the first draft, and a human stays accountable for what ships.
-**→ [How I use AI day to day to speed up delivery](AI-Enabled-Delivery.md)**
+### How I lead
+People first. Trust and psychological safety come before process.
+Every one-to-one follows my [5-3-5 Relationship Framework](https://github.com/saikatsunilganguly-cpu/Scrum-Master-Playbook/blob/main/frameworks/5-3-5-relationship-framework.md):
+the first 5 minutes are about the person, the next 3 are about the work, and the final 5 are about how I can help them.
 
 ### Start here
 | Repository | What you'll find |
@@ -22,8 +19,12 @@ I push hard for AI adoption with **Claude** and **Atlassian Rovo**, and I keep S
 | [Scrum-Master-Playbook](https://github.com/saikatsunilganguly-cpu/Scrum-Master-Playbook) | How I build trust, coach teams, facilitate and manage stakeholders, including the 5-3-5 framework |
 | [AI-for-Scrum-Masters](https://github.com/saikatsunilganguly-cpu/AI-for-Scrum-Masters) | Sprint Risk Detector, an AI agent kit for Scrum Masters, 68 prompts and responsible-AI guardrails for regulated teams |
 
-### Applied project
-**[MSIT capstone: governed IT helpdesk triage](https://saikatsunilganguly-cpu.github.io/msit5910-helpdesk-capstone/)**  
-Designed a helpdesk triage process with an audit trail, role-based masking of sensitive tickets and a human-review fallback, then ran it as a small delivery: requirements, tagged releases, testing and measured results. Rule-based by design, so every decision can be audited. 98% categorisation accuracy on a 50-ticket test set · 55 automated tests · 5 tagged releases.
+### Things I've shipped
+- 🤖 [RoboDad](https://robodad.app): a live AI "dad" app for teens. I lead it as product owner ([robodadapp on GitHub](https://github.com/robodadapp)).
 
-📫 [LinkedIn](https://www.linkedin.com/in/saikatsunilganguly/) · saikat.ganguly@outlook.com
+### Credentials
+PMP · PMI-ACP · CSP-SM · SAFe RTE · MSc IT (University of the People)
+
+📫 [LinkedIn](https://www.linkedin.com/in/saikatsunilganguly/)
+
+Dad, classical music lover, and I cook a good chicken masala.
