@@ -137,7 +137,7 @@ Scrum's **3-5-3** (roles, events, artifacts) describes the framework. My **5-3-5
 
 <div align="center">
 
-**Frameworks and certifications:** Scrum · SAFe · PMP · PMI-ACP · CSP-SM · SAFe RTE
+**Frameworks and certifications:** Scrum · SAFe · PMP · PMI-ACP · CSP-SM · A-CSM · SAFe RTE · Nebius AI Leader
 
 *Open to conversations about AI-enabled delivery, Agile transformation and helping teams ship faster without burning out.*
 

@@ -24,8 +24,10 @@ is a cap on how much I talk, not an agenda: up to 5 minutes on the person, 3 on 
 - 📊 [RoboDad delivery dashboard](https://saikatsunilganguly-cpu.github.io/RoboDad-Delivery-Dashboard/): sprints, flow and a Monte Carlo forecast from a real Jira board and GitHub, refreshed automatically ([code](https://github.com/saikatsunilganguly-cpu/RoboDad-Delivery-Dashboard))
 - 🤖 [RoboDad](https://robodad.app): a live AI "dad" app for teens. I lead it as product owner ([robodadapp on GitHub](https://github.com/robodadapp)).
 
+These projects are built with AI assistance; I own the decisions and review.
+
 ### Credentials
-PMP · PMI-ACP · CSP-SM · SAFe RTE · MSc IT (University of the People)
+PMP · PMI-ACP · CSP-SM · A-CSM · SAFe RTE · Nebius AI Leader · MSc IT (University of the People)
 
 📫 [LinkedIn](https://www.linkedin.com/in/saikatsunilganguly/)
 
