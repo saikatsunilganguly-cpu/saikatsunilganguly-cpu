@@ -123,9 +123,9 @@ Faster delivery means nothing if the team loses trust, ownership or quality. AI 
 
 ---
 
-## 🧭 My leadership lens: 5-3-5
+## 🧭 My leadership lens: 5-3-5 at team level
 
-Scrum's **3-5-3** (roles, events, artifacts) describes the framework. My **5-3-5** describes where I put my attention:
+Scrum's **3-5-3** (roles, events, artifacts) describes the framework. My **5-3-5** is a [limit on how much I talk in one-to-ones](https://github.com/saikatsunilganguly-cpu/Scrum-Master-Playbook/blob/main/frameworks/5-3-5-relationship-framework.md): 5 minutes on the person, 3 on the work, 5 on how I can help. Below is the same principle at team level, where the numbers show where my attention goes, not minutes:
 
 | | Focus | With AI, that means… |
 |:-:|---|---|
