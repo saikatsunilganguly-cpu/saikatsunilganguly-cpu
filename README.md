@@ -18,6 +18,7 @@ is a cap on how much I talk, not an agenda: up to 5 minutes on the person, 3 on 
 |---|---|
 | [Scrum-Master-Playbook](https://github.com/saikatsunilganguly-cpu/Scrum-Master-Playbook) | How I build trust, coach teams, facilitate and manage stakeholders, including the 5-3-5 framework |
 | [AI-for-Scrum-Masters](https://github.com/saikatsunilganguly-cpu/AI-for-Scrum-Masters) | Sprint Risk Detector, an AI agent kit for Scrum Masters, 68 prompts and responsible-AI guardrails for regulated teams |
+| [Agile-Retrospective-Toolkit](https://github.com/saikatsunilganguly-cpu/Agile-Retrospective-Toolkit) | 56 retro formats grouped by team situation, plus facilitation guides and health checks |
 
 ### Things I've shipped
 - 📘 [Ask My Playbook](https://ask-my-playbook.streamlit.app): ask a real delivery question and get an answer from my own playbook, with the section cited. If it isn't covered, it says so ([code](https://github.com/saikatsunilganguly-cpu/ask-my-playbook))
