@@ -1,7 +1,7 @@
 # Saikat Ganguly
 **Delivery and program leader who makes AI adoption safe and measurable in regulated industries.** Toronto, Canada.
 
-I'm an Agile Delivery Manager at Accion Labs. Before that I was a Senior Scrum Master and Project Manager, including an engagement through Ciklum. I run delivery with Scrum and SAFe in commercial and retail banking, retirement and wealth, eCommerce, supply chain and ERP.
+I'm an Agile Delivery Manager, most recently at Accion Labs, and I'm open to new roles. Before that I was a Senior Scrum Master and Project Manager, including an engagement through Ciklum. I run delivery with Scrum and SAFe in commercial and retail banking, retirement and wealth, eCommerce, supply chain and ERP.
 
 ### Proof
 1. **Cut a team's code-review wait roughly in half.** A backend billing team had a lead time of about 10 days. About half of it was spent waiting for review, because one senior reviewer was shared across several teams. I got the team's Claude licences approved, encouraged AI-assisted review and made AI upskilling part of bi-weekly performance reviews. The wait dropped by roughly half. → [AI-for-Scrum-Masters](https://github.com/saikatsunilganguly-cpu/AI-for-Scrum-Masters)
@@ -28,7 +28,7 @@ is a cap on how much I talk, not an agenda: up to 5 minutes on the person, 3 on 
 These projects are built with AI assistance; I own the decisions and review.
 
 ### Credentials
-PMP · PMI-ACP · CSP-SM · A-CSM · SAFe RTE · Nebius AI Leader · MSc IT (University of the People)
+PMP · PMI-ACP · CSP-SM · A-CSM · SAFe RTE · Nebius AI Leader · Nebius Agentic AI Builder · MSc IT (University of the People)
 
 📫 [LinkedIn](https://www.linkedin.com/in/saikatsunilganguly/)
 
